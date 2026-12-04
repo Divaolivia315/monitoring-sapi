@@ -1,0 +1,53 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ---- Virtual environments ----
+.env
+.venv/
+venv/
+env/
+ENV/
+
+# ---- Development tooling ----
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# ---- YOLO runtime outputs ----
+runs/
+*.mp4
+*.avi
+
+# ---- Datasets (too large for Git — use DVC or Git LFS) ----
+datasets/
+
+# ---- Model artifacts (consider Git LFS for .pt files) ----
+# Uncomment to ignore model files:
+# models/*.pt
+# models/*.joblib
+# models/*.pkl
+
+# ---- Logs ----
+*.log
+*.sqlite
+
+# ---- OS ----
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Tugas Akhir
+Tugas_Akhir_Muhammad_Aqshal_Said_Noor.md
